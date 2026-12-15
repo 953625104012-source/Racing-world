@@ -27,6 +27,47 @@
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Racing World","url":"https://www.racingworld.example","description":"Discover iconic racing cars, legendary automotive brands, motorsport culture and performance engineering at Racing World.","publisher":{"@type":"Organization","name":"Racing World"}}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.racingworld.example/#organization",
+      "name": "Racing World",
+      "url": "https://www.racingworld.example/",
+      "description": "Racing World is an automotive showcase featuring racing cars, supercars, performance engineering and motorsport culture."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.racingworld.example/#website",
+      "url": "https://www.racingworld.example/",
+      "name": "Racing World",
+      "description": "Discover racing cars, automotive brands, performance machines and motorsport stories.",
+      "publisher": {
+        "@id": "https://www.racingworld.example/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.racingworld.example/#webpage",
+      "url": "https://www.racingworld.example/",
+      "name": "Racing World | Racing Cars and Motorsport",
+      "isPartOf": {
+        "@id": "https://www.racingworld.example/#website"
+      },
+      "about": {
+        "@id": "https://www.racingworld.example/#organization"
+      },
+      "description": "Explore racing cars, supercars, automotive brands and performance engineering.",
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+
 </head>
 <body>
 <div class="topline"></div><header><div class="container nav"><a class="logo" href="index.html" aria-label="Racing World home">RACING<span>WORLD</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html" class="" >About</a><a href="cars.html" class="" >Cars</a><a href="brands.html" class="" >Brands</a><a href="gallery.html" class="" >Gallery</a><a href="news.html" class="" >News</a><a href="contact.html" class="" >Contact</a></nav></div></header>
